@@ -1,0 +1,18 @@
+mcp==1.1.2
+fastmcp>=2.0,<3
+azure-identity==1.19.0
+azure-mgmt-resource==23.2.0
+azure-mgmt-network==27.0.0
+azure-mgmt-storage==21.2.1
+azure-mgmt-compute==33.0.0
+# groq: use 0.12+ for httpx 0.28+; else pin httpx to 0.27.x (Groq passes 'proxies' in old versions)
+groq>=0.12
+httpx>=0.27,<0.28
+# OpenAI Agents SDK (MCP tools integration, like yt-mcp-agent)
+openai>=1.50
+openai-agents>=0.3
+# LangChain / LangGraph (optional alternative agent)
+langchain-core>=0.3
+langchain-groq>=0.2
+langgraph>=0.2
+python-dotenv==1.0.1
